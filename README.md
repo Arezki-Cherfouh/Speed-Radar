@@ -173,7 +173,3 @@ if (speedKMH > 30) {
 ## License
 
 MIT - Free for learning and modification
-
-```
-
-```
